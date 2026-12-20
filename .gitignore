@@ -1,0 +1,5 @@
+QuickBar.ini
+*.exe
+*.log
+runtime/
+.vscode/
